@@ -1,0 +1,283 @@
+{
+  "projects": [
+    {
+      "slug": "karyana-store",
+      "title": "Karyana Store",
+      "category": "E-Commerce",
+      "intro": "An online grocery shop with a product catalog, cart, checkout and admin dashboard.",
+      "objective": "Help families assemble a weekly order quickly and give staff a clear queue.",
+      "approach": "Group staples by aisle. Keep quantities and the basket visible while browsing.",
+      "display": "Shop the pantry",
+      "features": "Rice,Flour,Tea",
+      "style": 0,
+      "stack": "",
+      "concept": true
+    },
+    {
+      "slug": "taskflow-app",
+      "title": "TaskFlow App",
+      "category": "Applications",
+      "intro": "A productivity workspace with authentication and real-time synchronization.",
+      "objective": "Give a team one view of ownership and progress across devices.",
+      "approach": "Use columns for task status and compact labels for priority. Surface sync state near the board title.",
+      "display": "Today’s tasks",
+      "features": "Review copy,Design sprint,Publish",
+      "style": 1,
+      "stack": "",
+      "concept": true
+    },
+    {
+      "slug": "nova-studio",
+      "title": "Nova Studio",
+      "category": "Branding",
+      "intro": "A coordinated brand identity and motion graphics package.",
+      "objective": "Build recognition across small social clips and wide title screens.",
+      "approach": "Pair an oversized wordmark with a radial symbol that can unfold into motion.",
+      "display": "NOVA®",
+      "features": "Identity,Motion,Titles",
+      "style": 2,
+      "stack": "",
+      "concept": true
+    },
+    {
+      "slug": "fitzone",
+      "title": "FitZone",
+      "category": "Landing pages",
+      "intro": "A gym landing page with a class booking flow.",
+      "objective": "Help visitors choose a session before committing to a membership.",
+      "approach": "Use bold type and a high contrast schedule. Carry the class name through the booking steps.",
+      "display": "MOVE BETTER.",
+      "features": "Strength,Cardio,Mobility",
+      "style": 3,
+      "stack": "",
+      "concept": true
+    },
+    {
+      "slug": "bitebox",
+      "title": "BiteBox",
+      "category": "Websites",
+      "intro": "A restaurant website for menu discovery and online ordering.",
+      "objective": "Make it easy to compare dishes and check an order on the go.",
+      "approach": "Use short category labels and keep the order summary close to the menu.",
+      "display": "Lunch is served.",
+      "features": "Bowls,Wraps,Sides",
+      "style": 4,
+      "stack": "",
+      "concept": true
+    },
+    {
+      "slug": "portfolio-pro",
+      "title": "Portfolio Pro",
+      "category": "Websites",
+      "intro": "A personal portfolio for a freelance designer.",
+      "objective": "Let visitors judge creative range and understand the designer’s role.",
+      "approach": "Lead with editorial typography and give each project a consistent space for credits and context.",
+      "display": "Selected work",
+      "features": "Editorial,Digital,Print",
+      "style": 5,
+      "stack": "",
+      "concept": true
+    }
+  ],
+  "services": [
+    {
+      "slug": "business-websites",
+      "title": "Business Websites",
+      "category": "Websites",
+      "price": 75000,
+      "monthly": false,
+      "intro": "Responsive sites that explain your business and turn visits into inquiries.",
+      "deliverables": "Page map,Custom page layouts,Inquiry form,Search metadata",
+      "benefit": "Give prospective customers a clear path from your offer to a conversation.",
+      "question": "Can my team update the site?",
+      "answer": "We can plan an editor for the pages your team changes often. The Business package includes a CMS.",
+      "featured": true
+    },
+    {
+      "slug": "e-commerce",
+      "title": "E-Commerce",
+      "category": "Websites",
+      "price": 200000,
+      "monthly": false,
+      "intro": "Online stores with product catalogs, shopping carts and secure checkout.",
+      "deliverables": "Product and category pages,Shopping cart,Payment gateway connection,Order dashboard",
+      "benefit": "Make products easy to find and orders easy to manage.",
+      "question": "Which payment methods can I accept?",
+      "answer": "We check provider availability in your market and agree on a gateway before implementation. You supply an approved merchant account.",
+      "featured": true
+    },
+    {
+      "slug": "portfolio-websites",
+      "title": "Portfolio Websites",
+      "category": "Websites",
+      "price": 50000,
+      "monthly": false,
+      "intro": "Personal websites and professional profiles built around your work.",
+      "deliverables": "Art direction,Project gallery,Individual case studies,Contact links",
+      "benefit": "Help the right clients recognize what you bring to a project.",
+      "question": "What should I prepare?",
+      "answer": "Bring a short biography and a selection of work with permission to share it.",
+      "featured": false
+    },
+    {
+      "slug": "landing-pages",
+      "title": "Landing Pages",
+      "category": "Websites",
+      "price": 35000,
+      "monthly": false,
+      "intro": "Focused pages for product launches, campaigns and new offers.",
+      "deliverables": "Content outline,Campaign design,Lead capture,Mobile testing",
+      "benefit": "Guide traffic from an ad or email toward one measurable action.",
+      "question": "Can leads go to my CRM?",
+      "answer": "Share the platform and fields you use so we can scope the connection.",
+      "featured": false
+    },
+    {
+      "slug": "frontend-development",
+      "title": "Frontend Development",
+      "category": "Websites",
+      "price": 75000,
+      "monthly": false,
+      "intro": "Responsive interfaces with smooth motion and maintainable code.",
+      "deliverables": "Reusable components,Responsive states,Interaction design,Browser testing",
+      "benefit": "Turn approved designs into a consistent interface your team can extend.",
+      "question": "Can you use our existing design system?",
+      "answer": "Yes. We review your tokens, components and code conventions first.",
+      "featured": false
+    },
+    {
+      "slug": "custom-web-apps",
+      "title": "Custom Web Apps",
+      "category": "Apps & Backend",
+      "price": 200000,
+      "monthly": false,
+      "intro": "Dashboards, booking systems and portals tailored to your workflow.",
+      "deliverables": "Workflow map,Role-based screens,Data integration,Acceptance tests",
+      "benefit": "Replace repetitive handoffs with a shared workspace.",
+      "question": "How do we define a first release?",
+      "answer": "We map one complete workflow and prioritize the roles and screens needed to run it.",
+      "featured": true
+    },
+    {
+      "slug": "backend-databases",
+      "title": "Backend & Databases",
+      "category": "Apps & Backend",
+      "price": 100000,
+      "monthly": false,
+      "intro": "APIs, authentication, data architecture and integrations.",
+      "deliverables": "Data model,Access controls,API endpoints,Integration notes",
+      "benefit": "Connect your tools with clear rules for who can use each record.",
+      "question": "Can you migrate existing data?",
+      "answer": "We assess a sample export and plan mapping, validation and rollback as a separate scope item.",
+      "featured": false
+    },
+    {
+      "slug": "mobile-apps",
+      "title": "Mobile Apps",
+      "category": "Apps & Backend",
+      "price": 250000,
+      "monthly": false,
+      "intro": "Custom iOS and Android experiences built around your customers.",
+      "deliverables": "Screen flows,Mobile interface,API connections,Device checks",
+      "benefit": "Put frequent tasks within reach wherever customers work.",
+      "question": "Is store submission included?",
+      "answer": "We agree on release support and developer account responsibilities in the brief.",
+      "featured": true
+    },
+    {
+      "slug": "ui-ux-design",
+      "title": "UI/UX Design",
+      "category": "Design & Video",
+      "price": 60000,
+      "monthly": false,
+      "intro": "Wireframes, polished interfaces and interactive prototypes.",
+      "deliverables": "User journeys,Wireframes,Clickable prototype,Design specifications",
+      "benefit": "Check assumptions with a working flow before investing in development.",
+      "question": "Can my developer use the files?",
+      "answer": "We prepare approved screens, interaction notes and component states for handover.",
+      "featured": true
+    },
+    {
+      "slug": "video-motion",
+      "title": "Video & Motion Graphics",
+      "category": "Design & Video",
+      "price": 15000,
+      "monthly": false,
+      "intro": "Promotional edits, motion graphics and branded content.",
+      "deliverables": "Storyboard,Editing,Animated titles,Platform-ready exports",
+      "benefit": "Show how your product works in a format people can share.",
+      "question": "What determines the estimate?",
+      "answer": "Runtime, source footage, animation complexity and export formats shape the quote.",
+      "featured": true
+    },
+    {
+      "slug": "maintenance-support",
+      "title": "Maintenance & Support",
+      "category": "Support",
+      "price": 25000,
+      "monthly": true,
+      "intro": "Ongoing updates, bug fixes, performance tuning and assistance.",
+      "deliverables": "Site review,Update schedule,Agreed fixes,Maintenance summary",
+      "benefit": "Keep the website useful as content and business needs change.",
+      "question": "Can you maintain a site built elsewhere?",
+      "answer": "We review the stack and access requirements before agreeing on a monthly workload.",
+      "featured": false
+    }
+  ],
+  "articles": [
+    {
+      "slug": "faster-websites",
+      "title": "Five ways to make your website load faster",
+      "category": "Development",
+      "cover": "speed",
+      "published": true,
+      "intro": "Open your busiest landing page on a phone with Wi-Fi switched off. How long before you can read the offer and act on it? Start with that moment.",
+      "body": "Measure the first visit\nOpen the Network panel in your browser, disable caching and reload. Sort requests by size, then look at the waterfall to see what blocks the main image or heading. Repeat the test a few times under the same conditions. Write down the middle result.\n\nSize images for the layout\nA phone displaying a small product tile rarely needs the full studio photograph. Export several widths in WebP or AVIF and set sizes to match your grid. Give each image dimensions so the text below stays in place.\n\nPrioritize the opening view\nDeliver the main heading and hero image in the initial HTML. Lazy-load the gallery further down. If the browser only discovers the hero after a slideshow script runs, move its first frame into the page markup.\n\nTrim the scripts\nList every widget and identify who uses it. A map can wait for someone to request directions. A video can begin as a poster with a play control. Test the contact flow after removing any dependency.\n\nGive repeat visitors a shortcut\nUse long cache lifetimes for files with a version in the filename. Keep changing prices and account pages on separate cache rules. Repeat your first test, then reload with caching enabled to see what a returning visitor gets."
+    },
+    {
+      "slug": "micro-interactions",
+      "title": "Why micro-interactions make your product feel premium",
+      "category": "Design",
+      "cover": "motion",
+      "published": true,
+      "intro": "A save button has a small job with several possible endings. How it handles the awkward ones tells people whether they can trust the product.",
+      "body": "Draw the state changes\nSketch the button before a click, while saving, after confirmation and after a failed request. Name the action precisely. “Save address” sets a clearer expectation than “Continue” when someone is editing a shipping profile.\n\nMatch feedback to the work\nGive immediate press feedback. While a request is pending, prevent a second submission and keep the button the same width. Show “Saved” only when the server accepts the change. Announce the result through a polite live region for screen readers.\n\nMake failure recoverable\nKeep the entered address visible. Put a short explanation beside the problem and offer a retry. Try the flow offline and again on a slow connection. If a customer has to retype their street, fix that before polishing the transition.\n\nUse motion to connect states\nA selected item can gently settle into place. A check mark can fade in as the label changes. Honor reduced motion preferences and verify that a still frame communicates the same outcome."
+    },
+    {
+      "slug": "small-business-tech-stack",
+      "title": "Choosing the right tech stack for a small business",
+      "category": "Development",
+      "cover": "stack",
+      "published": true,
+      "intro": "Start with a routine Tuesday. Who needs to change a price, reconcile an order or publish an opening time? Those jobs narrow the technology choices quickly.",
+      "body": "Map one transaction\nFollow an order from product page to packing slip. Mark every system that needs the customer’s details. Check whether the payment provider supports your market and whether the order can reach the tools your team already uses.\n\nCompare the cost of ownership\nAsk for two estimates covering the same scope. Include hosting, paid extensions, maintenance, training and data export. A small subscription can be good value if it replaces hours of manual work each week.\n\nPrototype the hardest part\nFor a booking site, try rescheduling a paid appointment across time zones. For a shop, try a partial refund on a discounted order. Use test data. Watch a staff member attempt the task without coaching.\n\nPlan for handover\nKeep the domain and billing accounts under business control. Ask where the source files live, how to restore a backup and who can deploy a fix. Record those answers alongside the decision so the next developer understands the tradeoffs."
+    },
+    {
+      "slug": "spacing",
+      "title": "Spacing is the most underrated design skill",
+      "category": "Design",
+      "cover": "spacing",
+      "published": true,
+      "intro": "Take a crowded menu, hide the dividers and squint. If every line belongs to every other line, spacing can do much of the organizing.",
+      "body": "Group by meaning\nPut a dish name and its ingredients close together. Leave a larger gap before the next dish and more room before a new category. Readers can scan the groups even before the words come into focus.\n\nBuild a short scale\nTry 4, 8, 16, 24 and 40 pixels as starting points. Assign the small steps to related items and the larger ones to changes of topic. A short scale makes an accidental gap easier to spot across different pages.\n\nCheck awkward content\nReplace the shortest product name with a long one. Increase the text size and check that a wrapped price still belongs to the right dish. Use layout gaps and flexible heights so extra lines have somewhere to go.\n\nRemove one decoration\nHide a border, shadow or tinted background and look again. Keep it if the relationship becomes harder to read. Otherwise the quieter layout gives the food photography room to stand out."
+    },
+    {
+      "slug": "security-habits",
+      "title": "Simple security habits every small business should adopt",
+      "category": "Operations",
+      "cover": "security",
+      "published": true,
+      "intro": "Start with the accounts that can reset everything else. For many small teams that means email, the domain registrar and the hosting account.",
+      "body": "Give each person their own access\nUse individual logins and give people the permissions their work requires. Keep a short list of account owners. When a contract ends, remove the contractor’s access and review shared links.\n\nProtect sign-in and recovery\nUse a password manager to create unique passwords. Enable multifactor authentication, preferably passkeys or security keys where supported. Store recovery codes somewhere protected that you can reach if your usual device is lost.\n\nSchedule updates and backups\nAssign an owner to review updates and turn on automatic updates where appropriate. Keep a separate protected backup. Restore a sample into a test environment and check the files open correctly.\n\nPractice an unusual request\nAgree on a second channel for checking unexpected payment or account changes. Call a colleague using a known number. Give everyone a clear way to report suspicious messages promptly."
+    },
+    {
+      "slug": "mobile-first",
+      "title": "Designing for thumbs: mobile-first in practice",
+      "category": "Design",
+      "cover": "mobile",
+      "published": true,
+      "intro": "Try booking an appointment with one hand while carrying a bag. The distance between the date picker and the confirmation button suddenly matters.",
+      "body": "Design the shortest useful path\nPut the appointment type, available dates and total cost in the order a customer needs them. Delay optional questions until the booking is easy to understand. Keep a summary nearby as choices change.\n\nGive every tap room\nMake the whole label activate its checkbox. Leave space between neighboring actions, especially when one removes something. Test with both hands and check the edges of the screen where a case can get in the way.\n\nInvite the right keyboard\nUse email and telephone inputs for those fields. Enable autofill and keep labels visible once typing begins. Open the keyboard on a small phone and check that the active field and errors stay in view.\n\nTest interruptions\nSwitch to another app to check a date, then return. Rotate the phone and go back a step. A thoughtful flow preserves the chosen time and explains when a slot has become unavailable."
+    }
+  ]
+}

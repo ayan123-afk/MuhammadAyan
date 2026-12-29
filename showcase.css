@@ -1,0 +1,591 @@
+/* Portfolio edition */
+:root {
+  --edge: color-mix(in srgb, var(--blue) 15%, transparent);
+}
+body {
+  font-weight: 480;
+}
+main {
+  position: relative;
+  isolation: isolate;
+}
+main:before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 580px;
+  pointer-events: none;
+  z-index: -2;
+  background: radial-gradient(
+    ellipse at 83% 18%,
+    color-mix(in srgb, var(--blue) 6%, transparent),
+    transparent 56%
+  );
+}
+header {
+  background: color-mix(in srgb, var(--bg) 89%, transparent);
+  backdrop-filter: blur(20px);
+  position: sticky;
+  top: 0;
+  z-index: 12;
+}
+html {
+  scroll-padding-top: 86px;
+}
+.bar {
+  height: 78px;
+}
+.welcome {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  isolation: isolate;
+}
+.atmosphere {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse 38% 76% at 75% 58%,
+      color-mix(in srgb, var(--blue) 16%, transparent),
+      transparent
+    ),
+    radial-gradient(ellipse 38% 68% at 92% 37%, #5ad5ff22, transparent);
+}
+.atmosphere:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, var(--blue) 0.8px, transparent 1px);
+  background-size: 20px 20px;
+  mask-image: linear-gradient(90deg, transparent 15%, black 80%, transparent);
+  opacity: 0.18;
+}
+.atmosphere svg {
+  width: 100%;
+  height: 100%;
+  opacity: 0.55;
+  mask-image: linear-gradient(90deg, #0006, transparent 28%, black 64%);
+  animation: tide 15s ease-in-out infinite alternate;
+}
+.atmosphere path {
+  fill: none;
+  stroke: var(--blue);
+  stroke-width: 0.8px;
+  opacity: 0.28;
+}
+.debut {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 3%;
+  align-items: center;
+  padding: clamp(48px, 5.8vw, 98px) 0;
+}
+.hello {
+  animation: rise 0.7s both;
+}
+.available {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--muted);
+  font: 500 12px var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.available i {
+  display: inline-block;
+  height: 8px;
+  width: 8px;
+  margin-left: 5px;
+  background: #10b179;
+  border-radius: 50%;
+  box-shadow: 0 0 0 5px #12ba7d1a;
+}
+.hello h1,
+.featured h1,
+.case h1 {
+  font:
+    640 clamp(54px, 8vw, 128px)/0.93 "Manrope Variable",
+    sans-serif;
+  letter-spacing: -0.074em;
+  margin: 28px 0 26px -0.045em;
+}
+.hello h1 em {
+  font-size: 1.18em;
+  line-height: 1.01;
+  letter-spacing: -0.035em;
+}
+.hello h3 {
+  font-size: clamp(20px, 1.85vw, 32px);
+}
+.hello p {
+  font-size: clamp(16px, 1.29vw, 20px);
+  max-width: 44ch;
+  line-height: 1.66;
+  margin: 16px 0 28px;
+}
+.hello .actions {
+  gap: 14px;
+}
+.hello .actions a {
+  padding: 15px 23px;
+}
+.identity {
+  position: relative;
+  padding: 3% 0;
+}
+.portraitBox {
+  position: relative;
+  width: 78%;
+  margin: auto;
+  aspect-ratio: 1;
+  animation: rise 0.7s both;
+}
+.rim,
+.portraitCrop {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+}
+.rim {
+  inset: -7%;
+  border: 1px solid color-mix(in srgb, var(--blue) 33%, transparent);
+  animation: spin 44s linear infinite;
+}
+.rim:before,
+.rim:after {
+  content: "";
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  top: 50%;
+  left: -6px;
+  border-radius: 50%;
+  background: var(--blue);
+  box-shadow: 0 0 0 6px var(--edge);
+}
+.rim:after {
+  top: auto;
+  left: 50%;
+  bottom: -5px;
+  width: 8px;
+  height: 8px;
+}
+.portraitCrop {
+  overflow: hidden;
+  border: 8px solid var(--panel);
+  background: #c1e1ff;
+  box-shadow:
+    0 22px 66px #133fa526,
+    0 0 0 1px var(--edge);
+}
+.portraitCrop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.portraitCrop .real {
+  scale: 1.92;
+  transform-origin: 50% 12%;
+}
+.talent {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  background: var(--panel);
+  color: var(--blue);
+  border: 1px solid var(--line);
+  width: 16%;
+  aspect-ratio: 1;
+  border-radius: 28%;
+  box-shadow: 0 18px 36px #133f9a24;
+  animation: buoy 6s ease-in-out infinite alternate;
+}
+.talent svg {
+  width: 50%;
+  height: 50%;
+  stroke-width: 1.8;
+}
+.devtag {
+  top: 9%;
+  left: -2%;
+  rotate: -12deg;
+}
+.movtag {
+  bottom: 18%;
+  right: -5%;
+  rotate: 10deg;
+  background: #174bf2;
+  color: white;
+  animation-delay: -3s;
+}
+.modes {
+  display: flex;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 28%);
+  gap: 5px;
+  padding: 5px;
+  background: var(--panel);
+  border-radius: 36px;
+  border: 1px solid var(--line);
+  box-shadow: 0 6px 24px #04319025;
+}
+.modes button {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  border-radius: 25px;
+  padding: 10px 15px;
+  font:
+    600 13px "Manrope Variable",
+    sans-serif;
+}
+.modes button[aria-pressed="true"] {
+  color: var(--bg);
+  background: var(--ink);
+}
+.still * {
+  animation: none;
+}
+@keyframes tide {
+  to {
+    transform: translateY(6%) scaleY(1.1);
+  }
+}
+@keyframes buoy {
+  to {
+    transform: translateY(-9px);
+  }
+}
+.featured,
+.case {
+  padding: clamp(48px, 5vw, 84px) 0;
+}
+.featured h2,
+.featured h1,
+.case h1 {
+  font-size: clamp(54px, 5.8vw, 94px);
+  margin: 20px 0 0;
+  line-height: 1.05;
+}
+.featured > .split {
+  align-items: end;
+}
+.liveGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 52px);
+  margin-top: 38px;
+}
+.liveGrid article > .split {
+  margin: 24px 0 9px;
+  gap: 8px;
+}
+.liveGrid article p {
+  font-size: 16px;
+  margin: 14px 0 19px;
+  max-width: 51ch;
+}
+.liveGrid h3 {
+  font-size: clamp(22px, 2.1vw, 36px);
+}
+.direct {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--blue);
+}
+.projectCover {
+  display: block;
+}
+.window {
+  position: relative;
+  aspect-ratio: 1.58;
+  overflow: hidden;
+  border-radius: 22px;
+  container-type: inline-size;
+  display: grid;
+  place-items: center;
+}
+.filmShot {
+  background: linear-gradient(135deg, #dbeaff, #7cb6ff);
+}
+.companyShot {
+  background: linear-gradient(125deg, #e0dfff, #9991f8);
+}
+.miniBrowser {
+  border-radius: 2cqw;
+  overflow: hidden;
+  width: 85%;
+  box-shadow: 0 3cqw 7cqw #030f4540;
+  transition: transform 0.55s cubic-bezier(0.2, 0.8, 0.25, 1);
+}
+.projectCover:hover .miniBrowser {
+  transform: translateY(-1cqw) scale(1.045);
+}
+.miniBar {
+  display: flex;
+  align-items: center;
+  gap: 0.7cqw;
+  height: 5cqw;
+  background: white;
+  color: #33384a;
+  padding: 0 2cqw;
+}
+.miniBar b {
+  width: 1.1cqw;
+  height: 1.1cqw;
+  border-radius: 50%;
+  background: #cdd1dc;
+}
+.miniBar span {
+  margin: 0 auto;
+  translate: -3cqw 0;
+  font: 1.7cqw var(--mono);
+}
+.miniFilm,
+.miniStudio {
+  position: relative;
+  height: 43cqw;
+  color: #fff;
+  background: #0e101c;
+}
+.miniFilm > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.miniFilm > div {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(#0005, transparent, #0006);
+  padding: 3cqw;
+}
+.miniFilm b {
+  display: flex;
+  align-items: center;
+  gap: 1cqw;
+  align-self: start;
+  font-size: 2.6cqw;
+}
+.miniFilm b img {
+  width: 3cqw;
+  background: white;
+  border-radius: 0.6cqw;
+}
+.miniFilm strong {
+  font: 600 7cqw "Manrope Variable";
+  letter-spacing: -0.055em;
+  text-shadow: 0 0.5cqw 2cqw #0005;
+}
+.miniFilm em {
+  color: white;
+}
+.tracker {
+  display: flex;
+  align-items: center;
+  gap: 1cqw;
+  width: 100%;
+  font: 1.5cqw var(--mono);
+}
+.tracker i {
+  height: 0.48cqw;
+  flex: 1;
+  background: linear-gradient(90deg, #fff 33%, #ffffff60 33%);
+}
+.miniStudio {
+  padding: 4cqw 5cqw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.miniStudio b {
+  font: 1.8cqw var(--mono);
+  letter-spacing: 0.08em;
+}
+.miniStudio strong {
+  font: 600 5.2cqw/0.98 "Manrope Variable";
+  letter-spacing: -0.06em;
+  display: block;
+  margin: 3cqw 0;
+}
+.miniStudio em {
+  color: #90bbff;
+  font-size: 1.08em;
+}
+.miniStudio span {
+  background: white;
+  color: #171729;
+  padding: 1cqw 2cqw;
+  border-radius: 4cqw;
+  font: 600 1.7cqw "Manrope Variable";
+}
+.fold {
+  position: absolute;
+  right: 5cqw;
+  width: 32cqw;
+  aspect-ratio: 1;
+  animation: spin 38s linear infinite;
+}
+.fold i {
+  position: absolute;
+  inset: 0 24%;
+  border-radius: 50%;
+  border: 0.14cqw solid #b1caff99;
+  background: linear-gradient(
+    95deg,
+    #15195c,
+    #2a5cff 33%,
+    #dbeeff 44%,
+    #623cff 65%,
+    #161943
+  );
+}
+.case .dual {
+  align-items: center;
+  margin: 60px 0;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 5%;
+}
+.case .backgroundBrief {
+  align-items: start;
+  border-top: 1px solid var(--line);
+  padding-top: 60px;
+}
+.backgroundBrief h4 {
+  margin-top: 10px;
+}
+.backgroundBrief small {
+  color: var(--blue);
+}
+.studio img {
+  aspect-ratio: 1.9;
+}
+#selected {
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 960px) {
+  .debut {
+    gap: 1%;
+  }
+  .hello h1 {
+    font-size: 8vw;
+  }
+  .hello .actions a {
+    padding: 13px 17px;
+    font-size: 14px;
+  }
+  .portraitBox {
+    width: 83%;
+  }
+  .liveGrid h3 {
+    font-size: 22px;
+  }
+  .modes button {
+    padding: 8px 12px;
+  }
+  .direct {
+    font-size: 13px;
+  }
+}
+@media (max-width: 760px) {
+  .debut {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 36px;
+    padding: 33px 0 40px;
+  }
+  .identity {
+    padding: 0;
+  }
+  .portraitBox {
+    width: min(66vw, 285px);
+  }
+  .portraitCrop {
+    border-width: 5px;
+  }
+  .hello h1 {
+    font-size: clamp(44px, 14vw, 80px);
+    margin: 18px 0 22px;
+  }
+  .hello h3 {
+    font-size: clamp(17px, 4.5vw, 23px);
+  }
+  .hello p {
+    margin: 12px 0 20px;
+    font-size: 15px;
+  }
+  .liveGrid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+  .featured h1,
+  .featured h2,
+  .case h1 {
+    font-size: 12vw;
+  }
+  .case .dual {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin: 36px 0;
+  }
+  .featured .link {
+    font-size: 14px;
+  }
+  .available {
+    font-size: 10px;
+  }
+  .atmosphere svg {
+    height: 60%;
+  }
+  .hello .actions {
+    gap: 10px;
+  }
+  .hello .actions a {
+    padding: 13px 16px;
+    gap: 8px;
+  }
+  .modes button {
+    font-size: 12px;
+  }
+  .liveGrid article > .split {
+    margin-top: 18px;
+  }
+  .featured {
+    padding-top: 38px;
+  }
+}
+@media (max-width: 355px) {
+  .hello .actions a {
+    padding: 12px 11px;
+    font-size: 13px;
+  }
+  .featured > .split {
+    gap: 13px;
+  }
+  .liveGrid h3 {
+    font-size: 20px;
+  }
+}
+@media print {
+  header,
+  footer,
+  .atmosphere,
+  main:before {
+    display: none !important;
+  }
+}

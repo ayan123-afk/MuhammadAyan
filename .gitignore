@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env*
+.private/
+*.db*
+*.tsbuildinfo
+next-env.d.ts
+
+/app/
+/lib/
+/ui/
+/public/
